@@ -1,6 +1,6 @@
 {
   "om": "Ligakamper Mizunoligaen kvinner 26/27 med resultater og offisiell NVBF/DataProject-statistikk. Oppdateres av mandagsjobben; databasen henter filen automatisk.",
-  "oppdatert": "2026-12-08",
+  "oppdatert": "2026-12-10",
   "kamper": {
     "r1-forde-randaberg": {
       "home": "Førde Volleyballklubb",
@@ -34606,7 +34606,45 @@
       "round": "5",
       "venue": "Domus Athletica",
       "source": "nvbf",
-      "status": "kommende"
+      "status": "ferdig",
+      "setsHome": 0,
+      "setsAway": 3,
+      "setScores": [
+        [
+          0,
+          25
+        ],
+        [
+          0,
+          25
+        ],
+        [
+          0,
+          25
+        ]
+      ],
+      "nvbf": {
+        "url": "https://nvbf-web.dataproject.com/MatchStatistics.aspx?mID=3637&ID=97&CID=204&PID=155&type=LegList",
+        "source": "NVBF/DataProject",
+        "matchId": 3637,
+        "competitionId": 97,
+        "phaseId": 155,
+        "competition": "Mizunoligaen Kvinner 26/27",
+        "season": "2026/27",
+        "fetchedAt": "2026-12-10T07:06:20.225Z",
+        "scope": "result_only",
+        "status": "unavailable",
+        "teams": [],
+        "src": "nvbf",
+        "partial": true,
+        "raw": {
+          "decisionUrl": "https://volleyball.no/nyheter/vedtak-mizuno-kamp-osi-oslo-volley/",
+          "decisionPublished": "2026-12-04",
+          "matchPlayed": false,
+          "matchHeader": "OSI 0–3 Oslo Volley; 0/25 0/25 0/25",
+          "sourceNote": "Administrativt fastsatt resultat etter vedtak i NVBFs konkurranseutvalg. Kampen ble ikke spilt; ingen spillerstatistikk."
+        }
+      }
     },
     "r5-oslo-koll": {
       "home": "Oslo Volley",
