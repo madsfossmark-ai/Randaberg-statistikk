@@ -46198,10 +46198,56 @@
       "round": "7",
       "venue": "Råholthallen",
       "source": "egen",
-      "status": "kommende",
+      "status": "ferdig",
       "setsHome": 0,
-      "setsAway": 0,
-      "setScores": []
+      "setsAway": 3,
+      "setScores": [
+        [
+          13,
+          25
+        ],
+        [
+          23,
+          25
+        ],
+        [
+          20,
+          25
+        ]
+      ],
+      "nvbf": {
+        "url": "https://nvbf-web.dataproject.com/MatchStatistics.aspx?mID=3650&ID=97&CID=204&PID=155&type=LegList",
+        "checked": "hentet fra NVBF/DataProject 14.12.2026; verifisert resultat og sett; ingen validerte spillertall",
+        "source": "NVBF/DataProject",
+        "matchId": "3650",
+        "competitionId": "97",
+        "phaseId": "155",
+        "competition": "Mizunoligaen Kvinner 26/27",
+        "season": "2026/27",
+        "fetchedAt": "2026-12-14T07:01:59.348Z",
+        "scope": "result_only",
+        "status": "unavailable",
+        "validation": {
+          "status": "unavailable",
+          "checks": [],
+          "errors": [],
+          "missing": [
+            "NVBF har ikke publisert helkampstabeller for begge lag."
+          ],
+          "warnings": [],
+          "unavailableFields": [
+            "spillerposisjon utover liberomarkering",
+            "eksplisitt antall spilte sett"
+          ],
+          "notes": [
+            "0–2-statistikk beregnes ikke fra NVBF-tall."
+          ]
+        },
+        "teams": [],
+        "src": "NVBF",
+        "partial": true,
+        "statsFetchedAt": "2026-12-14T07:01:59.348Z"
+      }
     },
     "r7-forde-oksil": {
       "home": "Førde Volleyballklubb",
